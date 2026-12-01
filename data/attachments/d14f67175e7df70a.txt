@@ -1,7 +1,0 @@
-.........Console Logs.........
-
-Existe: [33mtrue[39m
-Visible: [33mtrue[39m
-Cantidad de elementos encontrados: [33m1[39m
-Existe: [33mtrue[39m
-Visible: [33mtrue[39m
