@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","30139","Validar funcionamiento del botón ocultar del Brick Short","Navbar","2026-12-03","passed","2026-12-03","","","",""
+"","37855","Validar elementos del Brick Short","Navbar","2026-12-03","passed","2026-12-03","","","",""
+"","11517","Validar existencia del botón EN VIVO del header y su texto forzando la falla","Inicio","2026-12-03","failed","2026-12-03","","","",""
+"","31971","Validar ingresar a Brick Short y cerrar","Navbar","2026-12-03","passed","2026-12-03","","","",""
+"","14568","Acceder al EN VIVO del header, cerrar y volver a la home","Inicio","2026-12-03","passed","2026-12-03","","","",""
+"","11707","Validar existencia del botón EN VIVO del header y su texto","Inicio","2026-12-03","passed","2026-12-03","","","",""
+"","14606","Acceder al EN VIVO del header y validar funcionamiento del botón Transmitir ","Inicio","2026-12-03","passed","2026-12-03","","","",""
