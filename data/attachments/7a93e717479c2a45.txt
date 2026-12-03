@@ -1,4 +1,0 @@
-.........Console Logs.........
-
-Existe: [33mtrue[39m
-Visible: [33mtrue[39m
