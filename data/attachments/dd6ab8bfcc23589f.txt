@@ -1,3 +1,0 @@
-.........Console Logs.........
-
-Tooltip visible después del cierre: [33mfalse[39m
